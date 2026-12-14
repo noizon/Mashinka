@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>БМВ</title>
+<style>
+body{
+  background: lightblue;
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.road{
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 80px;
+  background-color: gray;
+}
+
+#mashinka{
+  position: absolute;
+  bottom: 50px;
+  left: -250px;
+  width: 200px;
+  height: 80px;
+  animation: edem 3s forwards;
+}
+
+#kuzov{
+  width: 200px;
+  height: 50px;
+  background: red;
+  border-radius: 10px 20px 0 0;
+  position: absolute;
+  bottom: 20px;
+}
+
+#koleso1{
+  width: 35px;
+  height: 35px;
+  background: black;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 0;
+  left: 20px;
+}
+
+#koleso2{
+  width: 35px;
+  height: 35px;
+  background: black;
+  border-radius: 50%;
+  position: absolute;
+  bottom: 0;
+  right: 20px;
+}
+
+@keyframes edem{
+  from{ left: -250px; }
+  to{ left: calc(100vw - 250px); }
+}
+</style>
+</head>
+<body>
+
+<div class="road"></div>
+
+<div id="mashinka">
+  <div id="kuzov"></div>
+  <div id="koleso1"></div>
+  <div id="koleso2"></div>
+</div>
+
+</body>
+</html>
